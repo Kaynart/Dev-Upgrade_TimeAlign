@@ -1,4 +1,4 @@
-# Proposição de aprimoramento do framework plug-and-play *TimeAlign* através de exploração prática na mitigação de efeitos por divergência entre futuro e passado em confronto à abordagem da referência
+# TimeAlign sob divergências reais: Diagnóstico e aprimoramento do método _plug-and-play_ na mitigação de desvios temporais em cenários realistas de confronto com a referência
 
 Exploração realista e de impactos do *TimeAlign*
 
